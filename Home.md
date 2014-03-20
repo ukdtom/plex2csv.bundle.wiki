@@ -7,8 +7,8 @@ It'll allow you to export a section into a [CVS file](http://en.wikipedia.org/wi
 Please click below for futher information:
 
 * [Installation](https://github.com/ukdtom/plex2csv.bundle/wiki/Installation)
-* Trouble shooting
-* Forum link
+* [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
+* Forum link (Not there Yet)
 * [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
 
