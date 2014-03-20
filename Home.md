@@ -9,7 +9,7 @@ Please click below for futher information:
 * Installation
 * Trouble shooting
 * Forum link
-* License
+* [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
 
 
