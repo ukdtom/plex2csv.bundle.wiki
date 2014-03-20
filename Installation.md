@@ -1,14 +1,14 @@
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
-Use the UnSupported AppStore or
+Use the [UnSupported AppStore (Not yet there)](https://forums.plex.tv/index.php/topic/25523-unsupported-as-in-totally-unofficial-appstore/) or
 
 click on the "Download ZIP" button to the right of the main screen
 
 Extract zip, and copy it to your Plex Server at the following location:
 
-<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins, so all the files from this download ends up in a directory named "Plex-FindUnmatched.bundle"
+<Plex Server Install Directory>\Library\Plex Media Server\Plug-ins, so all the files from this download ends up in a directory named "plex2csv.bundle"
 
-Also take a look here for location of the Plug-ins folder
+Also take a look here for [location of the Plug-ins folder](https://plexapp.zendesk.com/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
 
 Then restart your Plex Server, and look under Channels (Under Applications if running from a Samsung device), where you should be able to find a new channel (Might have to wait some time before it shows, if running on a slow PMS server, aka an ARM based one)
 
