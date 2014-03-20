@@ -4,6 +4,23 @@ This is a plug-in, that will show up in [Plex](https://plex.tv/) as a channel, b
 
 It'll allow you to export a section into a [CVS file](http://en.wikipedia.org/wiki/Comma-separated_values).
 
+Please click below for futher information:
+
+* Installation
+* Trouble shooting
+* Forum link
+* License
+* Credits
+
+
+This plug-in is provided As-Is, and no responsibility is taken for the use of it.
+Use at your own risk!
+
+Best Regards
+
+Tommy
+
+Head Developer
 
 
 
