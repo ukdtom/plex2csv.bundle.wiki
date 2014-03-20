@@ -10,7 +10,7 @@ Please click below for futher information:
 * Trouble shooting
 * Forum link
 * License
-* Credits
+* [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
 
 
 This plug-in is provided As-Is, and no responsibility is taken for the use of it.
