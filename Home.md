@@ -20,7 +20,7 @@ Best Regards
 
 Tommy
 
-Head Developer
+Lead Developer
 
 
 
