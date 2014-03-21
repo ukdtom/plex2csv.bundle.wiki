@@ -1,6 +1,6 @@
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
-Use the [UnSupported AppStore (Not yet there)](https://forums.plex.tv/index.php/topic/25523-unsupported-as-in-totally-unofficial-appstore/) or
+Use the [UnSupported AppStore](https://forums.plex.tv/index.php/topic/25523-unsupported-as-in-totally-unofficial-appstore/) or
 
 click on the "Download ZIP" button to the right of the main screen
 
