@@ -1,0 +1,24 @@
+### Export Path
+When this channel is launched the first time, you can't select any sections to export before a valid export path has been entered.
+
+So start by creating a directory, and name it like "Export"
+
+On Windows, it could be like: c:\Export
+On QNAP, it could be like /share/MD0_DATA/Export
+
+Make sure, that the account that runs your Plex Media Server, has full rights to that directory
+
+Then when launching the Plex2csv Channel, enter the path from above.
+
+During an export, a directory below the export path will be created named Plex2csv, and in here, you'll find the exported csv files following a naming standard of:
+
+Name of Section-TimeStamp.csv
+
+### Wrap Lines
+Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
+
+### Movie export level
+You can select between 4 different export levels, namely "Simple", "Basic", "Extended" and "Extreme"
+The differences between those levels, is the amount of data extracted for your movie sections
+
+
