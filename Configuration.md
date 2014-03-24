@@ -1,3 +1,5 @@
+To configure this plug-in, click on the little gear icon on top right, after launching the Channel
+
 ### Export Path
 When this channel is launched the first time, you can't select any sections to export before a valid export path has been entered.
 
