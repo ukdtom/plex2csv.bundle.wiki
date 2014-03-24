@@ -6,7 +6,8 @@ When this channel is launched the first time, you can't select any sections to e
 So start by creating a directory, and name it like "Export"
 
 On Windows, it could be like: c:\Export
-On QNAP, it could be like /share/MD0_DATA/Export
+
+On Linux (QNAP here, but could be others as well) , it could be like /share/MD0_DATA/Export
 
 Make sure, that the account that runs your Plex Media Server, has full rights to that directory
 
