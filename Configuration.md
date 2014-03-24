@@ -20,7 +20,7 @@ Name of Section-TimeStamp.csv
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
-### Movie export level
+### Movie/TV export level
 You can select between 4 different export levels, namely "Simple", "Basic", "Extended" and "Extreme"
 The differences between those levels, is the amount of data extracted for your movie sections
 
