@@ -17,3 +17,5 @@ Click on the new Channel, and select Preferences (Little gear icon on top right)
 Note that it's strongly recommended, that you run an optimize of your database before running this plug-in, in order to make it faster, as well as to avoid a timeout when scanning the database.
 
 To optimize, on the main page of the web-manager, select @ the upper right the button named "More"
+
+[Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
