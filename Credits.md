@@ -7,3 +7,5 @@ This Plug-In has been developed by the following people:
 Part of the code came from another Plex Plug-In named [Plex-FindUnmatched](https://github.com/ukdtom/Plex-FindUnmatched.bundle)
 
 All credits also goes to the developers of that
+
+[Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
