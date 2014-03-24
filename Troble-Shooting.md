@@ -7,3 +7,5 @@ To locate the log, look here:
 Then locate the ones named : "com.plexapp.plugins.plex2csv.log" and could also be followed by a .number
 
 Logs can be provided to me publicly here, or if private is preferred, by Plex forums, where my ID is [dane22](https://forums.plex.tv/index.php/user/93609-dane22/)
+
+[Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
