@@ -8,6 +8,7 @@ Please click below for futher information:
 
 * [Installation](https://github.com/ukdtom/plex2csv.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/plex2csv.bundle/wiki/Configuration)
+* [The result](https://github.com/ukdtom/plex2csv.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
 * [Forum link](https://forums.plex.tv/index.php/topic/103115-rel-plex2csv/)
 * [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
