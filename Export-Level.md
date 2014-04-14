@@ -1,0 +1,44 @@
+Here's the fields that will be exported for a movie:
+
+# Simple
+* 'Media ID'
+* 'Title'
+* 'Studio'
+* 'Content Rating'
+* 'Summary'
+* 'Rating'
+* 'Year'
+* 'Genres'
+
+# Basic (Default, and includes all fields from above)
+* 'Tagline'
+* 'Release Date'
+* 'Writers'
+* 'Directors'
+* 'Roles'
+* 'Duration'
+
+# Extended (Includes all fields from above)
+* 'Original Title'
+* 'Collections'
+* 'Added'
+* 'Updated'
+
+# Extreme  (Include all fields from above)
+* 'Video Resolution'
+* 'Bitrate'
+* 'Width'
+* 'Height'
+* 'Aspect Ratio'
+* 'Audio Channels'
+* 'Audio Codec'
+* 'Video Codec'
+* 'Container'
+* 'Video FrameRate'
+
+# Extreme 2 (Include all fields from above)
+* 'Part File'
+* 'Part Size'
+* 'Part Indexed'
+* 'Part Duration'
+* 'Part Container'
