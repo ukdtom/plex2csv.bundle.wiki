@@ -10,7 +10,7 @@ Here's the fields that will be exported for a movie:
 * 'Year'
 * 'Genres'
 
-# Basic (Default, and includes all fields from above)
+## Basic (Default, and includes all fields from above)
 * 'Tagline'
 * 'Release Date'
 * 'Writers'
@@ -18,13 +18,13 @@ Here's the fields that will be exported for a movie:
 * 'Roles'
 * 'Duration'
 
-# Extended (Includes all fields from above)
+## Extended (Includes all fields from above)
 * 'Original Title'
 * 'Collections'
 * 'Added'
 * 'Updated'
 
-# Extreme  (Include all fields from above)
+## Extreme  (Include all fields from above)
 * 'Video Resolution'
 * 'Bitrate'
 * 'Width'
@@ -36,7 +36,7 @@ Here's the fields that will be exported for a movie:
 * 'Container'
 * 'Video FrameRate'
 
-# Extreme 2 (Include all fields from above)
+## Extreme 2 (Include all fields from above)
 * 'Part File'
 * 'Part Size'
 * 'Part Indexed'
