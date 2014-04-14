@@ -23,6 +23,7 @@ Since some fields can be very long, you have the option to wrap the lines, meani
 ### Movie export level
 You can select between 4 different export levels, namely "Simple", "Basic", "Extended", "Extreme" and "Extreme 2"
 The differences between those levels, is the amount of data extracted for your movie sections, so try them out
+To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
 
 ### TV export level
 You can select between 2 different export levels, namely "Simple" and "Basic"
