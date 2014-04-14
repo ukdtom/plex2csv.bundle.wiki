@@ -1,6 +1,6 @@
 Here's the fields that will be exported for a movie:
 
-## # Simple
+## Simple
 * 'Media ID'
 * 'Title'
 * 'Studio'
