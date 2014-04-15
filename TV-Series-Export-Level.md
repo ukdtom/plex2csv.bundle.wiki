@@ -21,3 +21,12 @@ Here's the fields that will be exported for a tv-serie:
 * 'Duration'
 * 'Added'
 * 'Updated'
+
+## Extended (Include all of above)
+* 'Part Duration'
+* 'Part File'
+* 'Part Size'
+* 'Part Indexed'
+* 'Part Container'
+
+
