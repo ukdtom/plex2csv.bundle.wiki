@@ -28,6 +28,8 @@ To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wik
 ### TV export level
 You can select between 2 different export levels, namely "Simple" and "Basic"
 The differences between those levels, is the amount of data extracted for your TV sections
+To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
+
 
 [Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
 
