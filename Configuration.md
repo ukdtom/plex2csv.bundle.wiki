@@ -26,7 +26,7 @@ The differences between those levels, is the amount of data extracted for your m
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
 
 ### TV export level
-You can select between 2 different export levels, namely "Simple" and "Basic"
+You can select between 3 different export levels, namely "Simple", "Basic" and "Extended"
 The differences between those levels, is the amount of data extracted for your TV sections
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
 
