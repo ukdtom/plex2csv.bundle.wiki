@@ -23,6 +23,20 @@ Here's the fields that will be exported for a tv-serie:
 * 'Updated'
 
 ## Extended (Include all of above)
+* 'Media Id'
+* 'Video Resolution'
+* 'Media Duration'
+* 'Bit Rate'
+* 'Width'
+* 'Height'
+* 'Aspect Ratio'
+* 'Audio Channels'
+* 'Audio Codec'
+* 'Video Codec'
+* 'Container'
+* 'Video FrameRate'
+
+## Extreme (Include all of above)
 * 'Part Duration'
 * 'Part File'
 * 'Part Size'
