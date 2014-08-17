@@ -10,6 +10,7 @@ Please click below for futher information:
 * [Configuration](https://github.com/ukdtom/plex2csv.bundle/wiki/Configuration)
 * [The result](https://github.com/ukdtom/plex2csv.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
+* [Community Tips & Tricks] (https://github.com/ukdtom/plex2csv.bundle/wiki/Community-Tips-&-Tricks)
 * [Forum link](https://forums.plex.tv/index.php/topic/103115-rel-plex2csv/)
 * [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
@@ -23,6 +24,5 @@ Best Regards
 Tommy
 
 Lead Developer
-
 
 
