@@ -17,7 +17,7 @@ Requesting 'http://127.0.0.1:324...y/metadata/1404'  followed shortly thereafter
  
 4. Copy http://127.0.0.1:324...y/metadata/1404 (your version) to the clipboard.
 5. Open any browser and paste the address from the previous step, remembering to remove the ' and to specify the local IP address of the PMS server.  (Note: If your outside your LAN, you'll need to specify the IP address of your router and the port opened to PMS.  See the Plex support page if you don't know how to do this.)   
-6. Search for “container=”. If ANY of the container values show <container=””>, chances are the file is corrupt.  As the PMS XML is derived from the file, and Plex2CSV depends on the XML to do its business, the corrupt file is causing the failure and not Plex2CSV.
+6. Search for “container=”. If ANY of the container values show `<container=””>`, chances are the file is corrupt.  As the PMS XML is derived from the file, and Plex2CSV depends on the XML to do its business, the corrupt file is causing the failure and not Plex2CSV.
 7. Now that you know the file name, try to open the file directly from the library (not using Plex).  If you get an error, you need to fix or delete the file, update your database (make sure the entry is gone), and then run Plex2CSV in “Extended” mode again. 
  
 This procedure should also apply for similar errors while running Plex2CSV in "Extreme" and "Extreme 2" modes.
