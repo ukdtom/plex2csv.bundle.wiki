@@ -12,6 +12,7 @@ Here's the fields that will be exported for a tv-serie:
 * 'Rating'
 
 ## Basic (Include all of above)
+* 'Episode sort title'
 * 'Studio'
 * 'Originally Aired'
 * 'Authors'
@@ -35,6 +36,8 @@ Here's the fields that will be exported for a tv-serie:
 * 'Video Codec'
 * 'Container'
 * 'Video FrameRate'
+* 'Locked fields'
+* 'Extras'
 
 ## Extreme (Include all of above)
 * 'Part Duration'
