@@ -9,6 +9,7 @@ Here's the fields that will be exported for a movie:
 * 'Rating'
 * 'Year'
 * 'Genres'
+* 'Sort title'
 
 ## Basic (Default, and includes all fields from above)
 * 'Tagline'
@@ -17,6 +18,8 @@ Here's the fields that will be exported for a movie:
 * 'Directors'
 * 'Roles'
 * 'Duration'
+* 'Locked fields'
+* 'Extras'
 
 ## Extended (Includes all fields from above)
 * 'Original Title'
