@@ -17,6 +17,8 @@ During an export, a directory below the export path will be created named Plex2c
 
 Name of Section-TimeStamp.csv
 
+Note: If above fails, then check out the [Community Tips & Tricks](https://github.com/ukdtom/plex2csv.bundle/wiki/Community-Tips-&-Tricks)
+
 ### Wrap Lines
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
