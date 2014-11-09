@@ -17,10 +17,6 @@ Please click below for futher information:
 * [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
 
-
-This plug-in is provided As-Is, and no responsibility is taken for the use of it.
-Use at your own risk!
-
 Best Regards
 
 Tommy
