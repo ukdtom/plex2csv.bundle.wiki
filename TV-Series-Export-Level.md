@@ -12,6 +12,8 @@ Here's the fields that will be exported for a tv-serie:
 * 'Rating'
 
 ## Basic (Include all of above)
+* 'View Count'
+* 'Last Viewed at'
 * 'Episode sort title'
 * 'Studio'
 * 'Originally Aired'
