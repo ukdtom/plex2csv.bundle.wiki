@@ -8,6 +8,8 @@ Please click below for futher information:
 
 * [Installation](https://github.com/ukdtom/plex2csv.bundle/wiki/Installation)
 * [Configuration](https://github.com/ukdtom/plex2csv.bundle/wiki/Configuration)
+* [Movie Export levels](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
+* [TV Shows Export levels](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
 * [The result](https://github.com/ukdtom/plex2csv.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
 * [Community Tips & Tricks] (https://github.com/ukdtom/plex2csv.bundle/wiki/Community-Tips-&-Tricks)
