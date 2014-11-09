@@ -12,7 +12,8 @@ Here's the fields that will be exported for a movie:
 * 'Sort title'
 
 ## Basic (Default, and includes all fields from above)
-* 'Watched'
+* 'View Count'
+' 'Last Viewed at'
 * 'Tagline'
 * 'Release Date'
 * 'Writers'
