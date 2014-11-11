@@ -13,7 +13,7 @@ Here's the fields that will be exported for a movie:
 
 ## Basic (Default, and includes all fields from above)
 * 'View Count'
-' 'Last Viewed at'
+* 'Last Viewed at'
 * 'Tagline'
 * 'Release Date'
 * 'Writers'
