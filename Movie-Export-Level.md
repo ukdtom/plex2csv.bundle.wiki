@@ -22,6 +22,7 @@ Here's the fields that will be exported for a movie:
 * 'Duration'
 * 'Locked fields'
 * 'Extras'
+* 'Labels'
 
 ## Extended (Includes all fields from above)
 * 'Original Title'
