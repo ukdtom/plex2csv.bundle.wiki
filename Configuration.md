@@ -32,6 +32,11 @@ You can select between 4 different export levels, namely "Simple", "Basic", "Ext
 The differences between those levels, is the amount of data extracted for your TV sections
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
 
+### Audio export level
+You can select between 2 different levels, namly "Simple" and "Basic"
+The differences between those levels is the amount of data extracted from Plex
+To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Audio-Export-Level)
+
 ### Authenticate @ plex.tv
 If you are using Plex in Home mode, then you need to enable this, and fill in your Plex-Pass credentials
 Also if not using Plex in Home mode, but has setup restrictions for network access, and haven't allowed 127.0.0.1/255.255.255.255, then this is also needed
