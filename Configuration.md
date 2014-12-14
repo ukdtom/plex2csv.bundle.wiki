@@ -34,7 +34,7 @@ To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wik
 
 ### Audio export level
 You can select between 2 different levels, namly "Simple" and "Basic"
-The differences between those levels is the amount of data extracted from Plex
+The differences between those levels is the amount of data extracted from Plex.
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Audio-Export-Level)
 
 ### Authenticate @ plex.tv
