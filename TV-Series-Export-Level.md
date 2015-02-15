@@ -40,6 +40,8 @@ Here's the fields that will be exported for a tv-serie:
 * 'Video FrameRate'
 * 'Locked fields'
 * 'Extras'
+* 'Audio Languages'
+* 'Subtitle Languages'
 
 ## Extreme (Include all of above)
 * 'Part Duration'
