@@ -50,3 +50,6 @@ Here's the fields that will be exported for a movie:
 * 'Part Indexed'
 * 'Part Duration'
 * 'Part Container'
+
+## Extreme 3 (Include all fields from above)
+* 'PMS Media Path'
