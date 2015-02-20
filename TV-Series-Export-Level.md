@@ -50,4 +50,7 @@ Here's the fields that will be exported for a tv-serie:
 * 'Part Indexed'
 * 'Part Container'
 
+## Extreme 2 (Include all of above)
+* 'PMS Export Path'       (Where subtitles etc are stored)
+
 
