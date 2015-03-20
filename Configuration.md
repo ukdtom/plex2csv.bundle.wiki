@@ -23,7 +23,7 @@ Note: If above fails, then check out the [Community Tips & Tricks](https://githu
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
 ### Movie export level
-You can select between 5 different export levels, namely "Simple", "Basic", "Extended", "Extreme" and "Extreme 2"
+You can select between 5 different export levels, namely "Simple", "Basic", "Extended", "Extreme", "Extreme 2" and "Extreme 3"
 The differences between those levels, is the amount of data extracted for your movie sections, so try them out
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
 
