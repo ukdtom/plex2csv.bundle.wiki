@@ -15,6 +15,7 @@ Please click below for futher information:
 * [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
 * [Community Tips & Tricks] (https://github.com/ukdtom/plex2csv.bundle/wiki/Community-Tips-&-Tricks)
 * [Forum link](https://forums.plex.tv/index.php/topic/103115-rel-plex2csv/)
+* [Developer....Look here](https://github.com/ukdtom/plex2csv.bundle/wiki/Developer)
 * [License](https://github.com/ukdtom/plex2csv.bundle/wiki/License)
 * [Credits](https://github.com/ukdtom/plex2csv.bundle/wiki/Credits)
 
