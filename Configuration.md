@@ -37,12 +37,5 @@ You can select between 2 different levels, namly "Simple" and "Basic"
 The differences between those levels is the amount of data extracted from Plex.
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Audio-Export-Level)
 
-### Authenticate @ plex.tv
-If you are using Plex in Home mode, then you need to enable this, and fill in your Plex-Pass credentials
-Also if not using Plex in Home mode, but has setup restrictions for network access, and haven't allowed 127.0.0.1/255.255.255.255, then this is also needed
-
-### Delete local stored token, and force new one from plex.tv
-Selecting this will cause the local cached authentication token to be deleted, and a new one will be created
-
 [Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
 
