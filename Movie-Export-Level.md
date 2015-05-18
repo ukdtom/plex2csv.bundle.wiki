@@ -53,4 +53,4 @@ Here's the fields that will be exported for a movie:
 * 'Part Container'
 
 ## Extreme 3 (Include all fields from above)
-* 'PMS Media Path'      (Where subtitles etc are stored)
+* 'PMS Media Path'      (Where subtitles, bif files (Index) etc are stored)
