@@ -24,7 +24,6 @@ Here's the fields that will be exported for a movie:
 * 'Extras'
 * 'Labels'
 * 'IMDB Id'
-* 'Metadata Language'
 
 ## Extended (Includes all fields from above)
 * 'Original Title'
