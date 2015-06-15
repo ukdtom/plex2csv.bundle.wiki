@@ -1,15 +1,17 @@
 To configure this plug-in, click on the little gear icon on top right, after launching the Channel
 
 ### Export Path
-When this channel is launched the first time, you can't select any sections to export before a valid export path has been entered.
+When this channel is launched the first time, it'll default to put the exported file in the same directory as the library you are trying to export. To use a custom directory, do the following:
 
-So start by creating a directory, and name it like "Export"
+Deselect the setting for "Auto Select Export path to match the section exported"
+
+Creating a directory, and name it like "Export"
 
 On Windows, it could be like: c:\Export
 
 On Linux (QNAP here, but could be others as well) , it could be like /share/MD0_DATA/Export
 
-Make sure, that the account that runs your Plex Media Server, has full rights to that directory
+**Make sure, that the account that runs your Plex Media Server, has full rights to that directory**
 
 Then when launching the Plex2csv Channel, enter the path from above.
 
