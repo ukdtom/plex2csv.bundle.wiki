@@ -1,5 +1,5 @@
 # Simple
-* 'Media ID'
+* 'Track ID'
 * 'Artist'
 * 'Album'
 * 'Title'
@@ -10,3 +10,11 @@
 * 'Duration'
 * 'Added'
 * 'Updated'
+
+# Extended (Include all of above)
+* 'Media ID'
+* 'bitrate'
+* 'audioChannels'
+* 'audioCodec'
+* 'container'
+
