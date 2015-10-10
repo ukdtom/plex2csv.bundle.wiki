@@ -10,7 +10,8 @@ Here's the fields that will be exported from a play list:
 * 'Summary'
 * 'Year'
 
-## Audio
+# Audio
+## Simple
 * 'Media ID'
 * 'Type'
 * 'Artist'
