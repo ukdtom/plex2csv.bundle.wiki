@@ -10,6 +10,7 @@
 * 'Duration'
 * 'Added'
 * 'Updated'
+* 'Country'
 
 # Extended (Include all of above)
 * 'Media ID'
