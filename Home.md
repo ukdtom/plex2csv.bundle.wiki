@@ -11,6 +11,7 @@ Please click below for futher information:
 * [Movie Export levels](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
 * [TV Shows Export levels](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
 * [Audio Export Levels](https://github.com/ukdtom/plex2csv.bundle/wiki/Audio-Export-Level)
+* [Play lists Export Levels](https://github.com/ukdtom/plex2csv.bundle/wiki/Play-Lists-Export-Level)
 * [The result](https://github.com/ukdtom/plex2csv.bundle/wiki/The-Result)
 * [Trouble Shooting](https://github.com/ukdtom/plex2csv.bundle/wiki/Troble-Shooting)
 * [Community Tips & Tricks] (https://github.com/ukdtom/plex2csv.bundle/wiki/Community-Tips-&-Tricks)
