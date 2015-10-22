@@ -5,12 +5,11 @@
 * 'Title'
 
 # Basic (Include all of above)
-* 'Artist Summery'
+* 'Rating Count'
 * 'Track No'
 * 'Duration'
 * 'Added'
 * 'Updated'
-* 'Country'
 
 # Extended (Include all of above)
 * 'Media ID'
