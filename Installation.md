@@ -1,8 +1,6 @@
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
-Use the [UnSupported AppStore](https://forums.plex.tv/index.php/topic/25523-unsupported-as-in-totally-unofficial-appstore/) or
-
-click on the "["Download Zip"](https://github.com/ukdtom/plex2csv.bundle/archive/master.zip)" button to the right of the main screen
+Click on the "["Download Zip"](https://github.com/ukdtom/plex2csv.bundle/archive/master.zip)" button to the right of the main screen
 
 Extract zip, and copy it to your Plex Server at the following location:
 
