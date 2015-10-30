@@ -31,7 +31,10 @@ Here's the fields that will be exported for a movie:
 * 'Added'
 * 'Updated'
 * 'Audio Languages'
+* 'Audio Title'
 * 'Subtitle Languages'
+* 'Subtitle Title'
+* 'Subtitle Codec'
 
 ## Extreme  (Include all fields from above)
 * 'Video Resolution'
