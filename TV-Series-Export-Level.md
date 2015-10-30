@@ -41,7 +41,10 @@ Here's the fields that will be exported for a tv-serie:
 * 'Locked fields'
 * 'Extras'
 * 'Audio Languages'
+* 'Audio Title'
 * 'Subtitle Languages'
+* 'Subtitle Title'
+* 'Subtitle Codec'
 
 ## Extreme (Include all of above)
 * 'Part Duration'
