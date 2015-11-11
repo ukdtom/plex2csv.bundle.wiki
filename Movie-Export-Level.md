@@ -78,6 +78,21 @@ Here's the fields that will be exported for a movie:
 * Video Stream language
 * Video Stream bitrate
 * Video Stream Codec
+* Audio Stream Selected
+* Audio Stream Default
+* Audio Stream Codec
+* Audio Stream Index
+* Audio Stream Channels
+* Audio Stream Bitrate
+* Audio Stream Language
+* Audio Stream Language Code
+* Audio Stream Audio Channel Layout
+* Audio Stream Bit Depth
+* Audio Stream Bitrate Mode
+* Audio Stream Codec ID
+* Audio Stream Duration
+* Audio Stream Profile
+* Audio Stream Sampling Rate
 
 ## Level 666
 * PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
