@@ -1,59 +1,83 @@
 Here's the fields that will be exported for a movie:
 
-## Simple
-* 'Media ID'
-* 'Title'
-* 'Studio'
-* 'Content Rating'
-* 'Summary'
-* 'Rating'
-* 'Year'
-* 'Genres'
-* 'Sort title'
+## Level 1
+* Media ID
+* Title
+* Sort title
+* Studio
+* Content Rating
+* Year
+* Rating
+* Summary
+* Genres
 
-## Basic (Default, and includes all fields from above)
-* 'View Count'
-* 'Last Viewed at'
-* 'Tagline'
-* 'Release Date'
-* 'Writers'
-* 'Directors'
-* 'Roles'
-* 'Duration'
-* 'Locked fields'
-* 'Extras'
-* 'Labels'
-* 'IMDB Id'
+## Level 2
+* View Count
+* Last Viewed at
+* Tagline
+* Release Date
+* Writers
+* Country
+* Duration
+* Directors
+* Roles
+* IMDB Id
 
-## Extended (Includes all fields from above)
-* 'Original Title'
-* 'Collections'
-* 'Added'
-* 'Updated'
-* 'Audio Languages'
-* 'Audio Title'
-* 'Subtitle Languages'
-* 'Subtitle Title'
-* 'Subtitle Codec'
+## Level 3
+* Labels
+* Locked Fields
+* Extras
+* Collections
+* Original Title
+* Added
+* Updated
+* Audio Languages
+* Audio Title
+* Subtitle Languages
+* Subtitle Title
+* Subtitle Codec
 
-## Extreme  (Include all fields from above)
-* 'Video Resolution'
-* 'Bitrate'
-* 'Width'
-* 'Height'
-* 'Aspect Ratio'
-* 'Audio Channels'
-* 'Audio Codec'
-* 'Video Codec'
-* 'Container'
-* 'Video FrameRate'
+## Level 4
+* Video Resolution
+* Bitrate
+* Width
+* Height
+* Aspect Ratio
+* Audio Channels
+* Audio Codec
+* Video Codec
+* Container
+* Video FrameRate
 
-## Extreme 2 (Include all fields from above)
-* 'Part File'
-* 'Part Size'
-* 'Part Indexed'
-* 'Part Duration'
-* 'Part Container'
+##Level 5
+* Part File
+* Part Size
+* Part Indexed
+* Part Duration
+* Part Container
+* Part Optimized for Streaming
 
-## Extreme 3 (Include all fields from above)
-* 'PMS Media Path'      (Where subtitles, bif files (Index) etc are stored)
+##Level 6
+* Video Stream pixelFormat
+* Video Stream profile
+* Video Stream refFrames
+* Video Stream scanType
+* Video Stream streamIdentifier
+* Video Stream width
+* Video Stream pixelAspectRatio
+* Video Stream height
+* Video Stream hasScalingMatrix
+* Video Stream frameRateMode
+* Video Stream frameRate
+* Video Stream codecID
+* Video Stream chromaSubsampling
+* Video Stream cabac
+* Video Stream bitDepth
+* Video Stream anamorphic
+* Video Stream language Code
+* Video Stream language
+* Video Stream bitrate
+* Video Stream Codec
+
+## Level 666
+* PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
