@@ -11,6 +11,8 @@ Here's the fields that will be exported for a movie:
 * Summary
 * Genres
 
+All of above, and:
+
 ## Level 2
 * View Count
 * Last Viewed at
@@ -22,6 +24,8 @@ Here's the fields that will be exported for a movie:
 * Directors
 * Roles
 * IMDB Id
+
+All of above, and:
 
 ## Level 3
 * Labels
@@ -37,6 +41,8 @@ Here's the fields that will be exported for a movie:
 * Subtitle Title
 * Subtitle Codec
 
+All of above, and:
+
 ## Level 4
 * Video Resolution
 * Bitrate
@@ -49,7 +55,9 @@ Here's the fields that will be exported for a movie:
 * Container
 * Video FrameRate
 
-##Level 5
+All of above, and:
+
+## Level 5
 * Part File
 * Part Size
 * Part Indexed
@@ -57,27 +65,34 @@ Here's the fields that will be exported for a movie:
 * Part Container
 * Part Optimized for Streaming
 
-##Level 6
-* Video Stream pixelFormat
-* Video Stream profile
-* Video Stream refFrames
-* Video Stream scanType
-* Video Stream streamIdentifier
-* Video Stream width
-* Video Stream pixelAspectRatio
-* Video Stream height
-* Video Stream hasScalingMatrix
-* Video Stream frameRateMode
-* Video Stream frameRate
-* Video Stream codecID
-* Video Stream chromaSubsampling
-* Video Stream cabac
-* Video Stream bitDepth
-* Video Stream anamorphic
-* Video Stream language Code
-* Video Stream language
-* Video Stream bitrate
+All of above, and:
+
+## Level 6
+* Video Stream Title
+* Video Stream Default
+* Video Stream Index
+* Video Stream Pixel Format
+* Video Stream Profile
+* Video Stream Ref Frames
+* Video Stream Scan Type
+* Video Stream Stream Identifier
+* Video Stream Width
+* Video Stream Pixel Aspect Ratio
+* Video Stream Height
+* Video Stream Has Scaling Matrix
+* Video Stream Frame Rate Mode
+* Video Stream Frame Rate
 * Video Stream Codec
+* Video Stream Codec ID
+* Video Stream Chroma Sub Sampling
+* Video Stream Cabac
+* Video Stream Anamorphic
+* Video Stream Language Code
+* Video Stream Language
+* Video Stream Bitrate
+* Video Stream Bit Depth
+* Video Stream Duration
+* Video Stream Level
 * Audio Stream Selected
 * Audio Stream Default
 * Audio Stream Codec
@@ -93,6 +108,16 @@ Here's the fields that will be exported for a movie:
 * Audio Stream Duration
 * Audio Stream Profile
 * Audio Stream Sampling Rate
+* Subtitle Stream Codec
+* Subtitle Stream Index
+* Subtitle Stream Language
+* Subtitle Stream Language Code
+* Subtitle Stream Codec ID
+* Subtitle Stream Format
+* Subtitle Stream Title
+* Subtitle Stream Selected
+
+All of above, and:
 
 ## Level 666
 * PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
