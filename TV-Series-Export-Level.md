@@ -1,59 +1,116 @@
 Here's the fields that will be exported for a tv-serie:
 
-## Simple
-* 'Media ID'
-* 'Series Title'
-* 'Episode Title'
-* 'Year'
-* 'Season'
-* 'Episode'
-* 'Content Rating'
-* 'Summary'
-* 'Rating'
+## Level 1
+* TV Show ID
+* Series Title
+* Episode Sort Title
+* Episode Title
+* Year
+* Season
+* Episode
+* Content Rating
+* Summary
+* Rating
 
-## Basic (Include all of above)
-* 'View Count'
-* 'Last Viewed at'
-* 'Episode sort title'
-* 'Studio'
-* 'Originally Aired'
-* 'Authors'
-* 'Genres'
-* 'Directors'
-* 'Roles'
-* 'Duration'
-* 'Added'
-* 'Updated'
+All of above, and:
 
-## Extended (Include all of above)
-* 'Media Id'
-* 'Video Resolution'
-* 'Media Duration'
-* 'Bit Rate'
-* 'Width'
-* 'Height'
-* 'Aspect Ratio'
-* 'Audio Channels'
-* 'Audio Codec'
-* 'Video Codec'
-* 'Container'
-* 'Video FrameRate'
-* 'Locked fields'
-* 'Extras'
-* 'Audio Languages'
-* 'Audio Title'
-* 'Subtitle Languages'
-* 'Subtitle Title'
-* 'Subtitle Codec'
+## Level 2
+* Studio
+* Originally Aired
+* Directors
+* Writers
+* Duration
+* Added
+* Updated
 
-## Extreme (Include all of above)
-* 'Part Duration'
-* 'Part File'
-* 'Part Size'
-* 'Part Indexed'
-* 'Part Container'
+All of above, and:
+	
+## Level 3
+* Media Video Resolution
+* Media Video Duration
+* Media Video Bitrate
+* Media Video Width
+* Media Video Height
+* Media Video Aspect Ratio
+* Media Video Audio Channels
+* Media Video Audio Codec
+* Media Video Video Codec
+* Media Video Container
+* Media Video FrameRate
+* Media Video Profile
+* Media Video Title
 
-## Extreme 2 (Include all of above)
-* 'PMS Export Path'       (Where subtitles etc are stored)
+All of above, and:
+
+## Level 4
+* Part File
+* Part Duration
+* Part Size
+* Part Container
+* Part Video Profile
+* Part Optimized for Streaming
+* Part Indexed
+* Locked Fields
+* Extras
+
+All of above, and:
+
+## Level 5
+* Video Stream Title
+* Video Stream Default
+* Video Stream Codec
+* Video Stream Index
+* Video Stream Bitrate
+* Video Stream Language
+* Video Stream Language Code
+* Video Stream Bit Depth
+* Video Stream Cabac
+* Video Stream Chroma Sub Sampling
+* Video Stream Codec ID
+* Video Stream Color Range
+* Video Stream Color Space
+* Video Stream Duration
+* Video Stream Frame Rate
+* Video Stream Frame Rate Mode
+* Video Stream Has Scaling Matrix
+* Video Stream Height
+* Video Stream Width
+* Video Stream Level
+* Video Stream Pixel Format
+* Video Stream Profile
+* Video Stream Ref Frames
+* Video Stream Scan Type
+
+All of above, and:
+
+## Level 6
+* Audio Stream Selected
+* Audio Stream Default
+* Audio Stream Codec
+* Audio Stream Index
+* Audio Stream Channels
+* Audio Stream Bitrate
+* Audio Stream Language
+* Audio Stream Language Code
+* Audio Stream Audio Channel Layout
+* Audio Stream Bit Depth
+* Audio Stream Bitrate Mode
+* Audio Stream Codec ID
+* Audio Stream Duration
+* Audio Stream Profile
+* Audio Stream Sampling Rate
+* Subtitle Stream Codec
+* Subtitle Stream Index
+* Subtitle Stream Language
+* Subtitle Stream Language Code
+* Subtitle Stream Codec ID
+* Subtitle Stream Format
+* Subtitle Stream Title
+* Subtitle Stream Selected
+
+All of above, and:
+
+## Level 666
+* PMS Export Path       (Where subtitles etc are stored)
 
 
