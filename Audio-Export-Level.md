@@ -4,6 +4,8 @@
 * Artist
 * Album
 
+All of above, and:
+
 ## Level 2
 * Rating Count
 * Track No
@@ -11,6 +13,8 @@
 * Duration
 * Added
 * Updated
+
+All of above, and:
 
 ## Level 3
 * Media ID
@@ -20,11 +24,15 @@
 * Container
 * Media Title
 
+All of above, and:
+
 ## Level 4
 * Part Duration
 * Part File
 * Part Size
 * Part Container
+
+All of above, and:
 
 ## Level 5
 * Mood
