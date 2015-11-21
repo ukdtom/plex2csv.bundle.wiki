@@ -1,10 +1,10 @@
-# Level 1
+## Level 1
 * Track ID
 * Title
 * Artist
 * Album
 
-# Level 2
+## Level 2
 * Rating Count
 * Track No
 * Year
@@ -12,7 +12,7 @@
 * Added
 * Updated
 
-# Level 3
+## Level 3
 * Media ID
 * Bitrate
 * Audio Channels
@@ -20,13 +20,13 @@
 * Container
 * Media Title
 
-# Level 4
+## Level 4
 * Part Duration
 * Part File
 * Part Size
 * Part Container
 
-# Level 5
+## Level 5
 * Mood
 * Stream Selected
 * Stream Codec
