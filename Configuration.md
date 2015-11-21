@@ -25,19 +25,29 @@ Note: If above fails, then check out the [Community Tips & Tricks](https://githu
 Since some fields can be very long, you have the option to wrap the lines, meaning that after "Max line length", the field will continue on a new line
 
 ### Movie export level
-You can select between 5 different export levels, namely "Simple", "Basic", "Extended", "Extreme", "Extreme 2" and "Extreme 3"
+You can select between 7 different export levels, namely "Level 1" up to "Level 666"
 The differences between those levels, is the amount of data extracted for your movie sections, so try them out
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Movie-Export-Level)
 
 ### TV export level
-You can select between 4 different export levels, namely "Simple", "Basic", "Extended" and "Extreme".
+You can select between 7 different export levels, namely "Level 1" up to "Level 666"
 The differences between those levels, is the amount of data extracted for your TV sections
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/TV-Series-Export-Level)
 
 ### Audio export level
-You can select between 2 different levels, namly "Simple" and "Basic"
+You can select between 5 different levels, namely "Level 1" up to "Level 5"
 The differences between those levels is the amount of data extracted from Plex.
 To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Audio-Export-Level)
+
+### Photo export level
+You can select between 3 different levels, namely "Level 1" up to "Level 3"
+The differences between those levels is the amount of data extracted from Plex.
+To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Photo-Export-Level)
+
+### Playlist export level
+You can select between "Simple" and "Basic"
+The differences between those levels is the amount of data extracted from Plex.
+To see the difference, look [here](https://github.com/ukdtom/plex2csv.bundle/wiki/Play-Lists-Export-Level)
 
 [Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
 
