@@ -55,7 +55,8 @@ If this is selected, then the fields named "Accessible" and "Exists" will be pop
 - TV-Show level 4 or above
 - Audio level 5 or above
 
-Accessible means the file can be read
+Accessible means the file can be read.
+
 Exists means the file exists
 Depending on permissions the two things can be different
 
