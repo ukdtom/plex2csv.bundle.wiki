@@ -58,7 +58,7 @@ If this is selected, then the fields named "Accessible" and "Exists" will be pop
 Accessible means the file can be read.
 
 Exists means the file exists
-Depending on permissions the two things can be different
+(Depending on permissions the two things can be different)
 
 [Back](https://github.com/ukdtom/plex2csv.bundle/wiki)
 
