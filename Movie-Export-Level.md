@@ -121,3 +121,15 @@ All of above, and:
 
 ## Level 666
 * PMS Media Path      (Where subtitles, bif files (Index) etc are stored) (costly level...Req. an additional call pr. movie
+
+***
+
+Special levels are stand-alones, that do not include previous levels
+
+***
+
+## Special Level 1
+* Title
+* Year
+* Release date
+* Audio Language
