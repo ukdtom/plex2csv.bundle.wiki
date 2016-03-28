@@ -23,7 +23,6 @@ All of above, and:
 * Duration
 * Directors
 * Roles
-* IMDB Id
 
 All of above, and:
 
@@ -40,6 +39,7 @@ All of above, and:
 * Subtitle Languages
 * Subtitle Title
 * Subtitle Codec
+* IMDB Id
 
 All of above, and:
 
