@@ -22,6 +22,7 @@ All of above, and:
 * Duration
 * Added
 * Updated
+* Thumbs uri
 
 All of above, and:
 	
