@@ -40,6 +40,8 @@ All of above, and:
 * Subtitle Title
 * Subtitle Codec
 * IMDB Id
+* Thumbs URI
+* Arts URI
 
 All of above, and:
 
