@@ -23,6 +23,8 @@ All of above, and:
 * Added
 * Updated
 * Thumbs uri
+* Collection
+* Locked Fields
 
 All of above, and:
 	
