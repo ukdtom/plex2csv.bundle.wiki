@@ -55,6 +55,7 @@ All of above, and:
 * Part Indexed
 * Locked Fields
 * Extras
+* MetaDb link
 
 All of above, and:
 
