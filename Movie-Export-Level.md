@@ -39,7 +39,7 @@ All of above, and:
 * Subtitle Languages
 * Subtitle Title
 * Subtitle Codec
-* IMDB Id
+* Metadb link
 * Thumbs URI
 * Arts URI
 
