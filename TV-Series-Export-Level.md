@@ -55,7 +55,7 @@ All of above, and:
 * Part Indexed
 * Locked Fields
 * Extras
-* MetaDb link
+* MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 
 All of above, and:
 
