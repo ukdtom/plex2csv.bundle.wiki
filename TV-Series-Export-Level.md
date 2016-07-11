@@ -53,7 +53,6 @@ All of above, and:
 * Part Video Profile
 * Part Optimized for Streaming
 * Part Indexed
-* Locked Fields
 * Extras
 * MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 
