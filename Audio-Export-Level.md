@@ -45,6 +45,6 @@ All of above, and:
 * Stream Bitrate Mode
 * Stream Duration
 * Stream Sampling Rate
-* Lyrics Codec'
+* Lyrics Codec
 * Lyrics Provider
 * Lyrics Timed
