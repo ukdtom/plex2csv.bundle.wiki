@@ -1,6 +1,8 @@
-Easy Way:
+## Easy Way:
 
 Use the [Unsupported AppStore V2 for Plex](http://forums.plex.tv/discussion/126254)
+
+## Manual Way:
 
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
