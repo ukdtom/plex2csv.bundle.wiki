@@ -62,6 +62,7 @@ All of above, and:
 ## Level 5
 * Part File
 * Part Size
+* Part Size as Bytes
 * Part Indexed
 * Part Duration
 * Part Container
