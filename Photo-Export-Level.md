@@ -22,5 +22,6 @@ All of above, and:
 ## Level 3
 * Part File
 * Part Size
+* Part Size as Bytes
 * Part Container
 * Part Orientation
