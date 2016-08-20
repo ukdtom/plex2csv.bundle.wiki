@@ -30,6 +30,7 @@ All of above, and:
 * Part Duration
 * Part File
 * Part Size
+* Part Size as Bytes
 * Part Container
 
 All of above, and:
