@@ -1,3 +1,7 @@
+Easy Way:
+
+Use the [Unsupported AppStore V2 for Plex](http://forums.plex.tv/discussion/126254)
+
 To install this, either fork it, and use it, (and hopefully contribute with some code), or....
 
 Click on the "["Download Zip"](https://github.com/ukdtom/plex2csv.bundle/archive/master.zip)" button to the right of the main screen
