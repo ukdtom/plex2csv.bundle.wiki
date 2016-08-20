@@ -49,6 +49,7 @@ All of above, and:
 * Part File
 * Part Duration
 * Part Size
+* Part Size as Bytes
 * Part Container
 * Part Video Profile
 * Part Optimized for Streaming
@@ -116,4 +117,18 @@ All of above, and:
 ## Level 666
 * PMS Export Path       (Where subtitles etc are stored)
 
+## Show only 1    (Here we export only show info, and not episode info, and as such, much faster)
+* Title
+* Sort Title
+* Original Title
+* Summary
+* Originally Aired
+* Year
+* Rating
+* Content Rating
+* Studio
+* Poster url
+
+## Show only 2    (All of Show 1, as well as fields below)
+* MetaDB Link
 
