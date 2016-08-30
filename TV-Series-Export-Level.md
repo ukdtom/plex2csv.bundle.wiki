@@ -46,6 +46,7 @@ All of above, and:
 All of above, and:
 
 ## Level 4
+* MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
 * Part File
 * Part Duration
 * Part Size
@@ -55,7 +56,8 @@ All of above, and:
 * Part Optimized for Streaming
 * Part Indexed
 * Extras
-* MetaDb link (Supports TheTVDb, TheMovieDB, AniDB)
+* Accessible
+* Exists
 
 All of above, and:
 
