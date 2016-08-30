@@ -39,6 +39,8 @@ All of above, and:
 * Subtitle Languages
 * Subtitle Title
 * Subtitle Codec
+* Accessible
+* Exists
 * Metadb link (Supports IMDB, TheMovieDB, Data18)
 * Thumbs URI
 * Arts URI
