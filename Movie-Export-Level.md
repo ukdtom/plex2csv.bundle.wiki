@@ -44,6 +44,8 @@ All of above, and:
 * Metadb link (Supports IMDB, TheMovieDB, Data18)
 * Thumbs URI
 * Arts URI
+* Chapter Source (Can be either N/A, agent, media, mixed depending on where the info was fetched from)
+* Chapter Title
 
 All of above, and:
 
