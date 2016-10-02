@@ -39,6 +39,7 @@ All of above, and:
 * Subtitle Languages
 * Subtitle Title
 * Subtitle Codec
+* Subtitle Forced
 * Accessible
 * Exists
 * Metadb link (Supports IMDB, TheMovieDB, Data18)
