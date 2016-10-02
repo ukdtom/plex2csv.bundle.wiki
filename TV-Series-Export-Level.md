@@ -106,6 +106,7 @@ All of above, and:
 * Audio Stream Profile
 * Audio Stream Sampling Rate
 * Subtitle Stream Codec
+* Subtitle Stream Forced
 * Subtitle Stream Index
 * Subtitle Stream Language
 * Subtitle Stream Language Code
