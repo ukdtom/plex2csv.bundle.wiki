@@ -58,6 +58,8 @@ All of above, and:
 * Extras
 * Accessible
 * Exists
+* Part Deep Analysis Version
+* Required Bandwidths
 
 All of above, and:
 
@@ -86,6 +88,7 @@ All of above, and:
 * Video Stream Profile
 * Video Stream Ref Frames
 * Video Stream Scan Type
+* Video Stream Required Bandwidths
 
 All of above, and:
 
@@ -105,6 +108,7 @@ All of above, and:
 * Audio Stream Duration
 * Audio Stream Profile
 * Audio Stream Sampling Rate
+* Audio Stream Required Bandwidths
 * Subtitle Stream Codec
 * Subtitle Stream Forced
 * Subtitle Stream Index
@@ -114,6 +118,7 @@ All of above, and:
 * Subtitle Stream Format
 * Subtitle Stream Title
 * Subtitle Stream Selected
+* Subtitle Stream Required Bandwidths
 
 All of above, and:
 
