@@ -72,6 +72,8 @@ All of above, and:
 * Part Duration
 * Part Container
 * Part Optimized for Streaming
+* Part Deep Analysis Version
+* Required Bandwidths 
 
 All of above, and:
 
@@ -100,6 +102,7 @@ All of above, and:
 * Video Stream Bitrate
 * Video Stream Bit Depth
 * Video Stream Duration
+* Video Stream Required Bandwidths
 * Video Stream Level
 * Audio Stream Selected
 * Audio Stream Default
@@ -116,6 +119,7 @@ All of above, and:
 * Audio Stream Duration
 * Audio Stream Profile
 * Audio Stream Sampling Rate
+* Audio Stream Required Bandwidths
 * Subtitle Stream Codec
 * Subtitle Stream Index
 * Subtitle Stream Language
@@ -124,6 +128,7 @@ All of above, and:
 * Subtitle Stream Format
 * Subtitle Stream Title
 * Subtitle Stream Selected
+* Subtitle Stream Required Bandwidths
 
 All of above, and:
 
